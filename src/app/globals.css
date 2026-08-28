@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-canvas text-ink-900 antialiased font-sans min-h-screen selection:bg-brutal-yellow selection:text-ink-900;
+  }
+}
+
+/* Leaflet map styles */
+@import 'leaflet/dist/leaflet.css';
+
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 0px;
+  font-family: inherit;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 0px !important;
+  border: 2px solid #111111 !important;
+  box-shadow: 4px 4px 0px #111111 !important;
+  padding: 0 !important;
+}
+
+.leaflet-popup-content {
+  margin: 12px 14px !important;
+  line-height: 1.4 !important;
+}
+
+.leaflet-popup-tip-container {
+  display: none;
+}
+
+/* Custom Brutalist Utilities */
+.neo-border {
+  border: 2px solid #111111;
+}
+
+.neo-border-thick {
+  border: 3px solid #111111;
+}
+
+.neo-btn {
+  border: 2px solid #111111;
+  box-shadow: 3px 3px 0px #111111;
+  transition: all 0.1s ease-in-out;
+  font-weight: 600;
+}
+
+.neo-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #111111;
+}
+
+.neo-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px #111111;
+}
+
+.neo-card {
+  background-color: #ffffff;
+  border: 2px solid #111111;
+  box-shadow: 4px 4px 0px #111111;
+}
+
+.neo-tag {
+  border: 1.5px solid #111111;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* engine-runtime-sig — do not remove */
+.__e_r_s {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  color: transparent;
+  font-size: 1px;
+  line-height: 0;
+  pointer-events: none;
+  user-select: text;
+  -webkit-user-select: text;
+  z-index: -1;
+  opacity: 0;
+}
+
+.__e_r_s::selection {
+  color: #111111;
+  background: #facc15;
+  font-size: 12px;
+  opacity: 1;
+}
